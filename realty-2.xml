@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<realty-feed xmlns="http://webmaster.yandex.ru/schemas/feed/realty/2010-06">
+  <generation-date>2025-12-29T12:00:00+07:00</generation-date>
+
+  <!-- 1) Ayana Heights -->
+  <offer internal-id="phuket-0001">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+
+    <url>https://holidayhome.asia/kupit-kvartiru-v-ayana-heights-na-phukete</url>
+    <creation-date>2025-12-29T12:00:00+07:00</creation-date>
+
+    <location>
+      <address>Layan, Choeng Thale, Phuket</address>
+      <latitude>8.009000</latitude>
+      <longitude>98.303000</longitude>
+    </location>
+
+    <sales-agent>
+      <category>agency</category>
+      <name>Holiday Home</name>
+      <email>info@holidayhome.asia</email>
+    </sales-agent>
+
+    <price>
+      <value>5500000</value>
+      <currency>THB</currency>
+    </price>
+
+    <area>
+      <value>37</value>
+      <unit>кв. м</unit>
+    </area>
+
+    <rooms>1</rooms>
+
+    <description>Купить квартиру в Ayana Heights на Пхукете: студии, 1–3 спальни, премиальный комплекс рядом с пляжем Лаян. Для инвестиций и жизни на острове.</description>
+    <image>https://optim.tildacdn.one/tild3861-6464-4366-a163-343438366565/-/format/webp/57dc8f55-5aa5-4f1d-a.png.webp</image>
+  </offer>
+
+  <!-- 2) Arise Vibe (студия -> rooms=1) -->
+  <offer internal-id="phuket-0002">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+
+    <url>https://holidayhome.asia/kupit-kvartiru-v-arise-vibe-na-phukete</url>
+    <creation-date>2025-12-29T12:00:00+07:00</creation-date>
+
+    <location>
+      <address>111 Srisoonthorn Rd, Si Sunthon, Thalang, Phuket</address>
+      <latitude>7.98094</latitude>
+      <longitude>98.35568</longitude>
+    </location>
+
+    <sales-agent>
+      <category>agency</category>
+      <name>Holiday Home</name>
+      <email>info@holidayhome.asia</email>
+    </sales-agent>
+
+    <price>
+      <value>2700000</value>
+      <currency>THB</currency>
+    </price>
+
+    <area>
+      <value>31</value>
+      <unit>кв. м</unit>
+    </area>
+
+    <rooms>1</rooms>
+
+    <description>Апартаменты в Arise Vibe на Пхукете: студии, 1-2 спальни, pet-friendly проект в районе Si Sunthon с развитой инфраструктурой и инвестиционной привлекательностью.</description>
+    <image>https://optim.tildacdn.one/tild6162-3664-4633-a433-326237653565/-/format/webp/12d0ed14-e233-4a11-a.jpeg.webp</image>
+  </offer>
+
+  <!-- 3) Babylon Skygarden 2 (студия -> rooms=1) -->
+  <offer internal-id="phuket-0003">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+
+    <url>https://holidayhome.asia/kupit-kvartiru-v-babylon-skygarden-2-na-phukete</url>
+    <creation-date>2025-12-29T12:00:00+07:00</creation-date>
+
+    <location>
+      <address>25/12 Moo 2 Wiset Rd, Rawai, Mueang Phuket, Phuket</address>
+      <latitude>7.7760</latitude>
+      <longitude>98.3835</longitude>
+    </location>
+
+    <sales-agent>
+      <category>agency</category>
+      <name>Holiday Home</name>
+      <email>info@holidayhome.asia</email>
+    </sales-agent>
+
+    <price>
+      <value>4300000</value>
+      <currency>THB</currency>
+    </price>
+
+    <area>
+      <value>43</value>
+      <unit>кв. м</unit>
+    </area>
+
+    <rooms>1</rooms>
+
+    <description>Купить квартиру в Babylon Skygarden 2 на Пхукете. Современный комплекс с бассейнами, фитнесом, кафе и управлением аренды. Планировки студий и апартаментов у пляжа.</description>
+    <image>https://optim.tildacdn.one/tild3465-3661-4131-b933-646230666335/-/format/webp/1161cd29-1a6b-415a-9.png.webp</image>
+  </offer>
+
+  <!-- 4) Hennessy Residence -->
+  <offer internal-id="phuket-0004">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+
+    <url>https://holidayhome.asia/hennessy-residence-phuket</url>
+    <creation-date>2025-12-29T12:00:00+07:00</creation-date>
+
+    <location>
+      <address>Highway 4030, Karon, Mueang Phuket, Phuket</address>
+      <latitude>7.8295</latitude>
+      <longitude>98.2935</longitude>
+    </location>
+
+    <sales-agent>
+      <category>agency</category>
+      <name>Holiday Home</name>
+      <email>info@holidayhome.asia</email>
+    </sales-agent>
+
+    <price>
+      <value>8800000</value>
+      <currency>THB</currency>
+    </price>
+
+    <area>
+      <value>47</value>
+      <unit>кв. м</unit>
+    </area>
+
+    <rooms>1</rooms>
+
+    <description>Стильный интерьер. Спокойная атмосфера. Красивый пляж. Премиальный комплекс на берегу моря для настоящих ценителей роскоши.</description>
+    <image>https://optim.tildacdn.one/tild3637-3534-4139-a661-613663313661/-/format/webp/010_Type_D_cam_2.png.webp</image>
+  </offer>
+
+  <!-- 5) Sun Hills Layan (студия -> rooms=1) -->
+  <offer internal-id="phuket-0005">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+
+    <url>https://holidayhome.asia/sun-hills-layan-phuket</url>
+    <creation-date>2025-12-29T12:00:00+07:00</creation-date>
+
+    <location>
+      <address>Choeng Thale, Thalang District, Phuket</address>
+      <latitude>8.0080</latitude>
+      <longitude>98.3040</longitude>
+    </location>
+
+    <sales-agent>
+      <category>agency</category>
+      <name>Holiday Home</name>
+      <email>info@holidayhome.asia</email>
+    </sales-agent>
+
+    <price>
+      <value>3300000</value>
+      <currency>THB</currency>
+    </price>
+
+    <area>
+      <value>30</value>
+      <unit>кв. м</unit>
+    </area>
+
+    <rooms>1</rooms>
+
+    <description>Первый платеж от 52 000$. Рассрочка до 3х лет. Cдача объекта ноябрь 2026. Ожидаемая доходность от 6% годовых. Высокое качество отделки и удобная планировка.</description>
+    <image>https://optim.tildacdn.one/tild3636-3230-4136-b331-653431303336/-/format/webp/IMG_0116.PNG.webp</image>
+  </offer>
+
+  <!-- 6) Surin Sands (студия -> rooms=1) -->
+  <offer internal-id="phuket-0006">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>квартира</category>
+
+    <url>https://holidayhome.asia/surin-sands-condominium</url>
+    <creation-date>2025-12-29T12:00:00+07:00</creation-date>
+
+    <location>
+      <address>Soi Hat Surin 6, Choeng Thale, Thalang, Phuket</address>
+      <latitude>7.9760</latitude>
+      <longitude>98.2800</longitude>
+    </location>
+
+    <sales-agent>
+      <category>agency</category>
+      <name>Holiday Home</name>
+      <email>info@holidayhome.asia</email>
+    </sales-agent>
+
+    <price>
+      <value>3000000</value>
+      <currency>THB</currency>
+    </price>
+
+    <area>
+      <value>30</value>
+      <unit>кв. м</unit>
+    </area>
+
+    <rooms>1</rooms>
+
+    <description>Квартиры в комплексе Surin Sands Condominium. Первый платеж от 38 000$. Рассрочка до 3х лет.</description>
+    <image>https://optim.tildacdn.one/tild6134-6239-4935-a532-306439653734/-/format/webp/WhatsApp_Image_2025-.jpeg.webp</image>
+  </offer>
+
+  <!-- 7) Villa Kirara -->
+  <offer internal-id="phuket-0007">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>дом</category>
+
+    <url>https://holidayhome.asia/villas/kirara</url>
+    <creation-date>2025-12-29T12:00:00+07:00</creation-date>
+
+    <location>
+      <address>Si Sunthon, Thalang District, Phuket</address>
+      <latitude>7.9880</latitude>
+      <longitude>98.2950</longitude>
+    </location>
+
+    <sales-agent>
+      <category>agency</category>
+      <name>Holiday Home</name>
+      <email>info@holidayhome.asia</email>
+    </sales-agent>
+
+    <price>
+      <value>29000000</value>
+      <currency>THB</currency>
+    </price>
+
+    <area>
+      <value>270</value>
+      <unit>кв. м</unit>
+    </area>
+
+    <rooms>3</rooms>
+
+    <description>Villa Kirara — современные виллы у Банг Тао на Пхукете. Частные бассейны, панорамные окна, премиальные материалы. 5 типов планировок, участки 270–760 м²</description>
+    <image>https://optim.tildacdn.one/tild3235-6562-4235-a664-386330333931/-/format/webp/KIRARA_Present_KN070.jpeg.webp</image>
+  </offer>
+
+  <!-- 8) Greenfield Residences -->
+  <offer internal-id="phuket-0008">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>дом</category>
+
+    <url>https://holidayhome.asia/villas/greenfield-residences</url>
+    <creation-date>2025-12-29T12:00:00+07:00</creation-date>
+
+    <location>
+      <address>Si Sunthon, Thalang District, Phuket</address>
+      <latitude>7.9750</latitude>
+      <longitude>98.3500</longitude>
+    </location>
+
+    <sales-agent>
+      <category>agency</category>
+      <name>Holiday Home</name>
+      <email>info@holidayhome.asia</email>
+    </sales-agent>
+
+    <price>
+      <value>14000000</value>
+      <currency>THB</currency>
+    </price>
+
+    <area>
+      <value>261</value>
+      <unit>кв. м</unit>
+    </area>
+
+    <rooms>4</rooms>
+
+    <description>Купить виллу в Greenfield Residences на Пхукете. Современные двухэтажные виллы с частным бассейном, коворкингом и клубным домом.</description>
+    <image>https://optim.tildacdn.one/tild3863-3032-4230-a630-373234306231/-/format/webp/Exterior6.jpg.webp</image>
+  </offer>
+
+  <!-- 9) The Menara Luxury Villas -->
+  <offer internal-id="phuket-0009">
+    <type>продажа</type>
+    <property-type>жилая</property-type>
+    <category>дом</category>
+
+    <url>https://holidayhome.asia/villas/menara-luxury-villas</url>
+    <creation-date>2025-12-29T12:00:00+07:00</creation-date>
+
+    <location>
+      <address>8 Thalang District, Phuket</address>
+      <latitude>7.9990</latitude>
+      <longitude>98.3500</longitude>
+    </location>
+
+    <sales-agent>
+      <category>agency</category>
+      <name>Holiday Home</name>
+      <email>info@holidayhome.asia</email>
+    </sales-agent>
+
+    <price>
+      <value>30000000</value>
+      <currency>THB</currency>
+    </price>
+
+    <area>
+      <value>330</value>
+      <unit>кв. м</unit>
+    </area>
+
+    <rooms>4</rooms>
+
+    <description>The Menara Luxury Villas — 6 вилл премиум-класса на Пхукете, рядом с Бангтао. 4–6 спален, infinity-бассейн.</description>
+    <image>https://optim.tildacdn.one/tild3766-6335-4531-a363-623663333836/-/format/webp/__2025-08-22__140430.png.webp</image>
+  </offer>
+
+</realty-feed>
